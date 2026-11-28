@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # jsonld-graph-check
 
@@ -21,6 +21,8 @@ localmente.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -142,6 +144,24 @@ Generalização de um script de validação usado internamente no
 [lucasferraz.com](https://lucasferraz.com) para conferir o `@graph` de
 Pessoa e entidade antes de todo deploy de schema, sem a lógica específica
 de página-casa e `@id` fixos daquele site.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [@id no JSON-LD para ligar entidades entre domínios](https://lucasferraz.com/blog/id-no-json-ld-entre-dominios/) (artigo no lucasferraz.com): como usar @id para ligar a mesma entidade entre páginas e domínios, incluindo a referência solta no grafo.
+- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (verbete do glossário da Lucas Ferraz SEO): o que é schema markup, os tipos e como testar.
+- [O que é grafo de conhecimento?](https://lucasferrazseo.com/glossario/grafo-de-conhecimento/) (verbete do glossário da Lucas Ferraz SEO): a rede de entidades e relações que o Google e as IAs usam, e como funciona.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [entity-sameas-check](https://github.com/LucasFerrazSEO/entity-sameas-check): Auditoria do sameAs de Organization e Person no JSON-LD: perfis mortos, duplicados, conferência no Wikidata.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI que compara o FAQ visível no HTML com o FAQPage do JSON-LD.
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): Modelos de JSON-LD organizados por tipo de site e de página, cada um com um @graph completo.
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): Modelos de JSON-LD para negócios e publishers brasileiros.
+- [geo-lint-action](https://github.com/LucasFerrazSEO/geo-lint-action): GitHub Action que roda verificações de GEO de código aberto nos pull requests.
 
 ## Como contribuir
 
