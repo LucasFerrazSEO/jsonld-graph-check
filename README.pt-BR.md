@@ -11,6 +11,8 @@ sem nenhuma ligação com o resto da estrutura. Confere também a paridade
 mínima de `FAQPage` com as perguntas que ela deveria enumerar. Roda
 localmente.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

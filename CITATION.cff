@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "jsonld-graph-check"
+abstract: "JSON-LD @graph validator: finds missing or duplicate @id, dangling references, isolated nodes and FAQPage gaps in schema.org structured data. Python CLI, MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/jsonld-graph-check"
+url: "https://lucasferraz.com/blog/id-no-json-ld-entre-dominios/"
+keywords:
+  - cli
+  - entity-seo
+  - json-ld
+  - knowledge-graph
+  - linked-data
+  - python
+  - schema-org
+  - seo
+  - structured-data
+  - validator

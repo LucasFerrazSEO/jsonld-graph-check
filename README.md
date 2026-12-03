@@ -11,6 +11,8 @@ link to the rest of the structure. It also checks the minimal parity of
 `FAQPage` with the questions it should list. It runs locally, and the
 tool prints its report in Brazilian Portuguese.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)
