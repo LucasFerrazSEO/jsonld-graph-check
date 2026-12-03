@@ -29,7 +29,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Prueba de resultados enriquecidos de Google (complementaria, después del despliegue) |
 | Limitaciones | Valida la estructura y la integridad referencial del grafo, no la validez frente a un tipo de schema.org ni el vocabulario oficial |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
