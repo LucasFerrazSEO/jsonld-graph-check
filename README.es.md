@@ -13,8 +13,28 @@ herramienta imprime su informe en portugués de Brasil.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Validador de línea de comandos de la integridad del @graph en JSON-LD |
+| Para quién es | Desarrolladores y profesionales de SEO que publican JSON-LD y lo revisan antes de cada despliegue |
+| Problema que resuelve | Un JSON con sintaxis válida no garantiza que el @graph tenga sentido como entidades enlazadas, y los nodos sueltos debilitan la confirmación de la entidad |
+| Qué verifica | @id ausente o duplicado, referencias sueltas, nodos aislados, paridad del FAQPage |
+| Entrada | Archivos HTML renderizados o archivos .json con el JSON-LD, uno o varios |
+| Salida | Informe en la terminal con errores y advertencias, código de salida 1 cuando hay un error |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, sin conexión a internet, ningún dato sale de tu equipo |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | Prueba de resultados enriquecidos de Google (complementaria, después del despliegue) |
+| Limitaciones | Valida la estructura y la integridad referencial del grafo, no la validez frente a un tipo de schema.org ni el vocabulario oficial |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)

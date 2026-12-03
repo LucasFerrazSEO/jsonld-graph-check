@@ -13,8 +13,28 @@ tool prints its report in Brazilian Portuguese.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line JSON-LD @graph integrity validator |
+| Who it is for | Developers and SEO professionals who publish JSON-LD and check it before each deploy |
+| Problem it solves | Valid JSON syntax does not mean the @graph makes sense as linked entities, and loose nodes weaken entity confirmation |
+| What it checks | Missing or duplicate @id, dangling references, isolated nodes, FAQPage parity |
+| Input | Rendered HTML files or .json files with the JSON-LD, one or several |
+| Output | Terminal report with errors and warnings, exit code 1 when there is an error |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, with no internet connection, no data leaves your machine |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Google Rich Results Test (complementary, after the deploy) |
+| Limitations | It checks graph structure and referential integrity, not validity against a schema.org type or the official vocabulary |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
