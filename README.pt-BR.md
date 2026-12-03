@@ -13,8 +13,28 @@ localmente.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Validador de linha de comando da integridade do @graph em JSON-LD |
+| Para quem é | Desenvolvedores e profissionais de SEO que publicam JSON-LD e conferem antes de cada deploy |
+| Problema que resolve | JSON com sintaxe válida não garante que o @graph faça sentido como entidades ligadas, e nós soltos enfraquecem a confirmação da entidade |
+| O que verifica | @id ausente ou duplicado, referências soltas, nós isolados, paridade do FAQPage |
+| Entrada | Arquivos HTML renderizados ou arquivos .json com o JSON-LD, um ou vários |
+| Saída | Relatório no terminal com erros e avisos, código de saída 1 quando há erro |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente, sem conexão com a internet, nenhum dado sai da sua máquina |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | Teste de pesquisa aprimorada do Google (complementar, depois do deploy) |
+| Limitações | Valida estrutura e integridade referencial do grafo, não a validade contra um tipo de schema.org nem o vocabulário oficial |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)
