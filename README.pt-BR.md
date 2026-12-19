@@ -11,7 +11,7 @@ sem nenhuma ligação com o resto da estrutura. Confere também a paridade
 mínima de `FAQPage` com as perguntas que ela deveria enumerar. Roda
 localmente.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -29,7 +29,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Teste de pesquisa aprimorada do Google (complementar, depois do deploy) |
 | Limitações | Valida estrutura e integridade referencial do grafo, não a validade contra um tipo de schema.org nem o vocabulário oficial |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -169,11 +169,9 @@ de página-casa e `@id` fixos daquele site.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
 - [@id no JSON-LD para ligar entidades entre domínios](https://lucasferraz.com/blog/id-no-json-ld-entre-dominios/) (artigo no lucasferraz.com): como usar @id para ligar a mesma entidade entre páginas e domínios, incluindo a referência solta no grafo.
-- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (verbete do glossário da Lucas Ferraz SEO): o que é schema markup, os tipos e como testar.
-- [O que é grafo de conhecimento?](https://lucasferrazseo.com/glossario/grafo-de-conhecimento/) (verbete do glossário da Lucas Ferraz SEO): a rede de entidades e relações que o Google e as IAs usam, e como funciona.
 
 ## Repositórios relacionados
 

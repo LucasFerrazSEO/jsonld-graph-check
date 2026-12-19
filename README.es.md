@@ -11,7 +11,7 @@ con el resto de la estructura. También comprueba la paridad mínima de
 `FAQPage` con las preguntas que debería listar. Se ejecuta localmente, y la
 herramienta imprime su informe en portugués de Brasil.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -29,7 +29,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Prueba de resultados enriquecidos de Google (complementaria, después del despliegue) |
 | Limitaciones | Valida la estructura y la integridad referencial del grafo, no la validez frente a un tipo de schema.org ni el vocabulario oficial |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -170,11 +170,9 @@ específica de la página de inicio de ese sitio ni de sus valores fijos de
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
 - [@id no JSON-LD para ligar entidades entre domínios](https://lucasferraz.com/blog/id-no-json-ld-entre-dominios/) (artículo en lucasferraz.com): cómo usar @id para enlazar la misma entidad entre páginas y dominios, incluida la referencia suelta en el grafo.
-- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (entrada del glosario de Lucas Ferraz SEO): qué es el schema markup, sus tipos y cómo probarlo.
-- [O que é grafo de conhecimento?](https://lucasferrazseo.com/glossario/grafo-de-conhecimento/) (entrada del glosario de Lucas Ferraz SEO): la red de entidades y relaciones que usan Google y las IA, y cómo funciona.
 
 ## Repositorios relacionados
 
